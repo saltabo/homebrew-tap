@@ -1,6 +1,6 @@
 cask "saltabo" do
-  version "1.4.5"
-  sha256 "9fea4181bd68d0445dcd1833afad94fa3ec6b55cd0a67e3dd3b564cc821dd8e1"
+  version "1.4.6"
+  sha256 "bfcca037d36640d418c7de86c0b303f5707d91a2a8414872bfc540595f3336d7"
 
   url "https://github.com/saltabo/saltabo.github.io/releases/download/v#{version}/Saltabo.zip"
   name "Saltabo"
